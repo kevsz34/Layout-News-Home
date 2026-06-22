@@ -19,7 +19,7 @@ p{
     font-size: 15px;
 }
 main{
-   
+   width: 100%;
     padding: 50px;
 }
 .popup{
@@ -45,7 +45,6 @@ header{
     display: none;
 }
 ul{
-    
     display: flex;
     list-style: none;
     gap: 30px;
@@ -121,6 +120,7 @@ li a:focus-visible{
     grid-row: 1/3;
     grid-column: 3;
 }
+
 #secondTtl{
     color: hsl(35, 77%, 62%);
     font-size: 30px;
@@ -318,9 +318,16 @@ color: hsl(233, 8%, 79%);
     display: inline-block;
     width: 250px;
  }
+ .articleText{
+    width: 100%;
+    max-width: 200px;
+ }
  .articleText p{
 max-width: 220px;
  }
+  .articleText a{
+    width: fit-content;
+  }
  .articleWeb img{
     max-width: 130px;
     height: 150px;
