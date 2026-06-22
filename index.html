@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="The Bright Future of Web 3.0? We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. But is it really fulfilling its promise?">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <button onclick="menu()" id="menu"></button>
-   <div class="popup">
+  <button type="button" class="menuBtn" aria-label="menu" aria-controls="menuPopup"></button>
+   <div id="menuPopup" class="popup">
             <nav>
             <ul>
                 <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Home</a></li>
@@ -54,7 +54,7 @@
                     
                 <section id="mainText">
                   <p>We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. But is it really fulfilling its promise?</p>
-                  <button aria-label="Read More"><a href="#" target="_blank">READ MORE</a></button>
+                  <a href="#" id="readMBtn" aria-label="Read More" target="_blank">READ MORE</a>
                 </section>
                 
             
@@ -120,6 +120,6 @@
         </section>
     </main>
   </div>
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

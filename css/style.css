@@ -59,6 +59,9 @@ li a{
 li a:hover{
     color: hsl(5, 85%, 63%);
 }
+li a:focus-visible{
+    color: hsl(5, 85%, 63%);
+}
 #mainImage{
     justify-self: end;
     grid-row: 1/2;
@@ -87,25 +90,27 @@ li a:hover{
     grid-row: 2;
    
 }
-#mainText button{
-    width: 54%;
-    padding: 20px 30px 20px 30px;
+#readMBtn{
+    width: 60%;
+    padding: 10px 20px 10px 20px;
+    text-align: center;
     border: none;
     letter-spacing: 5px;
     
     background-color: hsl(5, 85%, 63%);
 }
-#mainText button:hover{
-    background-color: hsl(240, 100%, 5%);
-    color:  hsl(36, 100%, 99%);
-}
- button a{
+ #readMBtn{
     color: hsl(240, 100%, 5%);
     font-weight: 700;
     text-decoration: none;
 }
- #mainText button:hover a{
-   color:  hsl(36, 100%, 99%);
+#readMBtn:hover{
+    background-color: hsl(240, 100%, 5%);
+    color:  hsl(36, 100%, 99%);
+}
+#readMBtn:focus-visible{
+    background-color: hsl(240, 100%, 5%);
+    color:  hsl(36, 100%, 99%);
 }
 #newSect{
     display: flex;
@@ -132,6 +137,9 @@ font-size: 20px;
 
 }
 .articleNew a:hover{
+color: hsl(35, 77%, 62%);
+}
+.articleNew a:focus-visible{
 color: hsl(35, 77%, 62%);
 }
 .articleNew p{
@@ -175,19 +183,30 @@ color: hsl(233, 8%, 79%);
 .articleText a:hover{
     color: hsl(5, 85%, 63%);
 }
+.articleText a:focus-visible{
+    color: hsl(5, 85%, 63%);
+}
 
 
 
 @media (max-width:600px)   {
+     body{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+    }
     .noScroll{
         overflow: hidden;
     }
     .overlay{
+        z-index: 2;
         display: flex;
         align-items: center;
         flex-direction: column;
     }
     .filterB{
+        z-index: 2;
         overflow: hidden;
         filter: brightness(0.3);
         background-color: rgba(0, 0, 0, 0.59);
@@ -209,7 +228,6 @@ color: hsl(233, 8%, 79%);
     min-height: 10vh;
 }
 .popup ul{
-    
     padding-left: 20px;
     min-height: 100vh;
     justify-content: center;
@@ -221,9 +239,9 @@ color: hsl(233, 8%, 79%);
     font-weight: 600;
 }
 #menu{
-    display: flex;
+    display: none;
     position: absolute;
-    z-index: 4;
+    z-index: 2;
     background-color: transparent;
     background-position: center;
     background-repeat: no-repeat;
@@ -232,30 +250,34 @@ color: hsl(233, 8%, 79%);
     width: 50px;
     height: 50px;
 }
-.menuLogo{
-     background-image: url(assets/images/icon-menu.svg);
-}
-.openedLogo{
-    background-image: url(assets/images/icon-menu-close.svg);
-}
-    body{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+ header{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 10px 10px 10px;
+    width: 100%;
     }
+.menuBtn{
+    position: absolute;
+    z-index: 4;
+    right: 15px;
+    top: 20px;
+    width: 40px;
+    height: 40px;
+    background-size: contain;
+    border: none;
+    background: url(../assets/images/icon-menu.svg)  center no-repeat;
+}
 
+.openedLogo{
+   background-image: url(../assets/images/icon-menu-close.svg);
+}
     main{
         max-width: 90%;
         padding: 0;
     }
 
-    header{
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 20px 10px 10px 10px;
-        width: 100%;
-    }
     #mainSect{
     display: flex;
     flex-direction: column;
@@ -280,7 +302,7 @@ color: hsl(233, 8%, 79%);
     font-weight: 400;
    
 }
-#mainText button{
+#readMBtn{
     width: 60%;
 }
 #topWebs{
